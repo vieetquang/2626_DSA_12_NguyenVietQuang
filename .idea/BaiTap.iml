@@ -10,6 +10,9 @@
       <sourceFolder url="file://$MODULE_DIR$/Tuan5/Quicksort1-Partition/src" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/Tuan5/FindTheMedian/src" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/Tuan9/BST-Insertion/src" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Tuan11/Pairs/src" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Tuan11/findTheRunningMedian/src" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Tuan12/src" isTestSource="false" />
     </content>
     <orderEntry type="inheritedJdk" />
     <orderEntry type="sourceFolder" forTests="false" />
